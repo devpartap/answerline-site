@@ -21,11 +21,6 @@ export interface ThemeConfig {
     font: string;
 }
 
-export interface WidgetConfig {
-    ui: UIConfig;
-    theme: ThemeConfig;
-}
-
 export interface TokenLimits {
     maxSessionTokens: number;
     maxClientTokens: number;

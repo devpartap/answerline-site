@@ -17,6 +17,8 @@ export default defineEventHandler(async (event) => {
         })
     }
 
+    console.log(`Fetching config for client ${clientId}`)
+
     try {
         // 2. Fetch the document from Firestore
         // We use a specific projection/selection if possible, but Firestore usually retrieves the whole doc.
