@@ -16,6 +16,7 @@
     "@tailwindcss/vite": "^4.1.18",
     "@unhead/vue": "^2.1.2",
     "eslint": "^9.39.2",
+    "firebase-admin": "^13.6.0",
     "nuxt": "^4.2.2",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3",
