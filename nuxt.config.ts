@@ -10,12 +10,32 @@ export default defineNuxtConfig({
         [
             tailwindcss(),
         ],
+      server:{
+          cors: true,
+      }
   },
 
-    nitro: {
-        routeRules: {
-            '/api/**': {
-                cors: true
+    routeRules: {
+        '/api/**': { cors: true },
+        '/answerline-widget.umd.js': {
+            cors: true,
+            headers: {
+                'Access-Control-Allow-Origin': '*',
+                'Access-Control-Allow-Methods': 'GET',
+                'Access-Control-Allow-Headers': '*',
+            },
+        },
+    },
+
+    nitro:{
+        preset: 'firebase',
+        firebase: {
+            gen: 2,
+            nodeVersion: '22',
+            httpsOptions: {
+                region: 'asia-south1',
+                memory: '512MiB',
+                maxInstances: 5,
             }
         }
     }

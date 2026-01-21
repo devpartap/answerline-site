@@ -9,7 +9,9 @@ export interface UIConfig {
     avatars?: string[];
     titleText?: string;
     titleTextEmo?: string;
+    description?:string;
     displayQuestions?: DisplayQuestion[];
+    icon:string;
 }
 
 export interface ThemeConfig {

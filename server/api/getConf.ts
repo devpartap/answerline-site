@@ -1,4 +1,4 @@
-import { defineEventHandler, getQuery, createError } from 'h3'
+import {defineEventHandler, getQuery, createError} from 'h3'
 import { db } from '~~/server/utils/firebase'
 
 
