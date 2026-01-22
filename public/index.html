@@ -10940,6 +10940,13 @@
     (function() {
         // --- CONFIGURATION ---
         const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxxda8z8bg5x09-PEEdbMI3f2sAerHvEy-J_Utg2DQQXDzXTrcOsKNGJKvPVOGf_aEYYg/exec";
+        const PAGE_TITLE = "Answerline"
+
+        function fixTitle() {
+            if (document.title !== PAGE_TITLE) {
+                document.title = PAGE_TITLE;
+            }
+        }
 
         // 1. Find the "Master" button (The one in the navbar that works)
         function findMasterButton() {
@@ -11074,9 +11081,11 @@
         observer.observe(document.body, { childList: true, subtree: true });
 
         // Initial run
+        fixTitle()
         setTimeout(() => {
             fixButtons();
             setupForm();
+            fixTitle();
         }, 500);
 
     })();
