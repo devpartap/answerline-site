@@ -28,4 +28,5 @@ firebase-debug.log
 firestore.indexes.json
 firebase.json
 firestore.rules
+.firebase
 
