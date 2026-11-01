@@ -21,7 +21,7 @@ DATA=$(cat <<EOF
       { "label": "Pricing", "message": "Tell me about your pricing." },
       { "label": "Support", "message": "I need technical support." }
     ],
-    icon:""
+    "icon": ""
   },
   "theme": {
     "primary": "#3B82F6",
