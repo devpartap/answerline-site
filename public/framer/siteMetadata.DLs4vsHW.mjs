@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.DwstSPKI.mjs";function t(e,t){return{description:`Transform customer engagement with intelligent AI solutions. Seamlessly integrate advanced chatbot technology into any platform`,favicon:`https://framerusercontent.com/assets/1eW5F5747Ko1WHwivR5qLIBXdew.svg`,robots:`max-image-preview:large`,socialImage:`https://framerusercontent.com/assets/AjBOjXudwsnhRWK4w0o8PPU2JJc.png`,title:`Answerline`}}var n=e((()=>{}));export{t as n,n as t};
+//# sourceMappingURL=siteMetadata.DLs4vsHW.mjs.map
